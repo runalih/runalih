@@ -35,6 +35,8 @@ I'm a new grad from the University of Illinois at Urbana-Champaign with a BS in 
 
 | Project | Description | Tech |
 |---|---|---|
+| [Garden Code Lab](https://github.com/runalih/garden-code-lab) | Interactive browser-based game teaching Python for/while loops to kids ages 10–12, with a live Pyodide (WASM) code sandbox | JavaScript · HTML/CSS · Pyodide |
+| [BakerBank](https://github.com/runalih/bakerbank) | Full-stack recipe costing app for food businesses, with ingredient-level cost tracking and unit conversion | React · TypeScript · Vite · Supabase |
 | [University Application Encyclopedia](https://github.com/runalih/University-Application-Encyclopedia) | Dashboard helping students discover universities and professors aligned with their academic interests | Python · MySQL · MongoDB · Neo4j |
 | [NBA Player Facial Morphing](https://github.com/runalih/NBA-Player-Facial-Morphing) | Computational photography project morphing NBA player faces using facial detection techniques | Python · OpenCV · Jupyter |
 | [Improvise A Jazz Solo](https://github.com/runalih/Improvise-A-Jazz-Solo) | LSTM-based deep learning model that learns musical patterns and generates original jazz solos | Python · TensorFlow |
